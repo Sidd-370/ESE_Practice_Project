@@ -1,0 +1,25 @@
+.ai-box {
+  background: white;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.ai-box h2 {
+  margin-bottom: 20px;
+}
+
+.ai-box input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.result-box {
+  margin-top: 20px;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
